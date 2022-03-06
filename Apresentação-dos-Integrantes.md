@@ -2,3 +2,5 @@
 ### Rafael Yasunori Ishibaru Yamashiro, estudante de ciências da computação no instituto presbiteriano mackenzie, amante de jogos competitivos e streamer nas horas vagas.
 ### Ian Theodoro Campanhã, estudante de ciências da computação no instituto presbiteriano Mackenzie, gosto de videogame, gatos e dormir sempre que possível.
 ### Diego Brian Park, estudante de ciências da computação no instituto presbiteriano mackenzie, gosto de tecnologia, esports e jogos.
+
+O negócio consiste em uma plataforma de compra e venda online, que possibilita que qualquer pessoa anuncie um produto e qualquer outro usuário compre esse produto e o receba em sua casa.
