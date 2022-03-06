@@ -1,0 +1,2 @@
+Welcome to the Stark-s-Industry wiki!
+Rafael Yasunori Ishibaru Yamashiro, estudante de ciências da computação no instituto presbiteriano mackenzie, amante de jogos competitivos e streamer nas horas vagas.
