@@ -5,3 +5,5 @@
 ### Felipe Jien Te Chuang, estudante de ciências da computação no instituto presbiteriano Mackenzie, gosto de usar computador, jogar jogos e praticar esportes como tênis e crossfit.
 
 O negócio consiste em uma plataforma de compra e venda online, que possibilita que qualquer pessoa anuncie um produto e qualquer outro usuário compre esse produto e o receba em sua casa.
+![promover anuncio](https://user-images.githubusercontent.com/56417585/157569996-014f8fc8-fd31-4d40-9d62-9641427800ee.jpg)
+
