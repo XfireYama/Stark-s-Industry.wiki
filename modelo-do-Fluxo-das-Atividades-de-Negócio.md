@@ -1,14 +1,14 @@
 ## Atores do software
 
-vendedor
-consumidor
-plataforma 
+<p>vendedor<p/>
+<p>consumidor<p/>
+<p>plataforma<p/> 
 
 ## Ações do Software
 
-criar anuncio
-remover anuncio
-realizar compra
-solicitar troca
-solicitar reembolso
-promover anuncio
+<p>criar anuncio<p/>
+<p>remover anuncio<p/>
+<p>realizar compra<p/>
+<p>solicitar troca<p/>
+<p>solicitar reembolso<p/>
+<p>promover anuncio<p/>
