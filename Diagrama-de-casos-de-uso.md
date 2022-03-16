@@ -1,7 +1,7 @@
 ## Atores:
 vendedor
--criar anuncio
--remover anuncio
+\n-criar anuncio
+\n-remover anuncio
 
 consumidor
 -realizar compra
