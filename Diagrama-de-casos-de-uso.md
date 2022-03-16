@@ -1,0 +1,3 @@
+Atores:
+
+Dicionário de dados:
