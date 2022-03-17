@@ -1,9 +1,8 @@
 ## Atores:
 * serviço de entrega - participa na entrega do produto
 * meio de pagamento - participa no processo de pagamento do produto
-* vendedor - anuncia produto, entrega, recebe pedido, troca/reembolso  
+* vendedor - anuncia produto, entrega, troca/reembolso  
 * consumidor - compra produto, troca/reembolso, entrega
-* meio de entrega - assim que efetuar o cliente efetuar o pagamento, o vendedor entrega o produto para o cliente
  
 
 ## Dicionário de dados:
@@ -11,7 +10,7 @@
 * O recebimento do valor do produto (menos taxas) por parte do vendedor deverá ser realizado através de um meio de pagamento 
 * O vendedor é quem anuncia um produto e recebe dinheiro
 * consumidor/cliente é quem compra um produto e realiza o pagamento
-* A plataforma administra com os pedidos do produto
-* O reembolso/troca deve ser efetuada através do vendedor
-* A entrega é por conta do vendedor
-* O anúncio é solicitado pelo vendedor para a plataforma
+* anuncia produto: quando um vendedor deseja anunciar um produto para venda
+* compra produto: quando um consumidor deseja comprar um produto
+* O reembolso/troca: deve ser efetuada quando o cliente deseja trocar o seu produto por outro ou receber o seu dinheiro de volta
+* entrega: O deslocamento do produto entre o vendedor e o consumidor
