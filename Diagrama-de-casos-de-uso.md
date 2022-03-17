@@ -14,3 +14,4 @@
 * compra produto: quando um consumidor deseja comprar um produto
 * O reembolso/troca: deve ser efetuada quando o cliente deseja trocar o seu produto por outro ou receber o seu dinheiro de volta
 * entrega: O deslocamento do produto entre o vendedor e o consumidor
+![Sem título](https://user-images.githubusercontent.com/82001150/158719316-0878381b-02ba-43e1-bb03-6f0d97b4325a.jpg)
