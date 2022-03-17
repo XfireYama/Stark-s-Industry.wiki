@@ -14,4 +14,4 @@
 * A plataforma administra com os pedidos do produto
 * O reembolso/troca deve ser efetuada através do vendedor
 * A entrega é por conta do vendedor
-*
+* O anúncio é solicitado pelo vendedor para a plataforma
