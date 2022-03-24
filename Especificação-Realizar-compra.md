@@ -4,6 +4,8 @@ Aluno: Ian Theodoro Campanhã
 ### Casos de realização de compra
 Atores: Vendedor, Plataforma, Consumidor
 
+Nome: Realizar Compra
+
 Sumário: Permitir que Consumidor realize uma compra na Plataforma
 
 Complexidade: Baixa
