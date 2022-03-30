@@ -1,6 +1,6 @@
 Aluno: Ian Theodoro Campanhã
 
-![especificaçao Casos de uso: realizar compra](https://user-images.githubusercontent.com/61765665/159980428-e74a50df-241f-42d1-952d-ad54594f0f51.png)
+![especificaçao realizar compra](https://user-images.githubusercontent.com/61765665/159980428-e74a50df-241f-42d1-952d-ad54594f0f51.png)
 ### Casos de realização de compra
 Atores: Vendedor, Plataforma, Consumidor
 
