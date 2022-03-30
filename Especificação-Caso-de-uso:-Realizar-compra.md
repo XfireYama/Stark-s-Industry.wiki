@@ -25,3 +25,10 @@ Ponto de extensão: Nenhum
 4. Consumidor realiza pagamento
 5. Plataforma recebe o pagamento
 6. Vendedor envia produto ao serviço de entrega
+7. Fim
+
+### Fluxo Alternativo
+1. Consumidor efetua pedido
+2. Plataforma confirma pedido
+3. Vendedor verifica que não há produto em estoque
+4. Fim
