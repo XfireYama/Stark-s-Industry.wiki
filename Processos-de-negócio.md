@@ -3,7 +3,7 @@ criar anuncio
 remover anuncio
 ![remove_anuncio](https://user-images.githubusercontent.com/101070455/157570845-f89951fa-e1b5-48c5-8204-913f076c803d.jpg)
 realizar compra
-![realizar_compra](https://user-images.githubusercontent.com/101070455/157570476-e562a80a-4770-4ba8-870b-2b00c5f26547.jpg)
+![especificaçao realizar compra](https://user-images.githubusercontent.com/61765665/159980428-e74a50df-241f-42d1-952d-ad54594f0f51.png)
 solicitar troca
 ![solicitar_troca](https://user-images.githubusercontent.com/101070455/157571853-67f9fe56-6224-4a14-b16f-2827b4f9cac0.jpg)
 solicitar reembolso
