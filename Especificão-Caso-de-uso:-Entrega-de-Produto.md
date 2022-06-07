@@ -1,17 +1,15 @@
-Especificão Caso de uso: Entrega de Produto
+# Atores: Vendedor, Plataforma, Consumidor
 
-Atores: Vendedor, Plataforma, Consumidor
+# Nome: Entrega de Produto
 
-Nome: Entrega de Produto
+# Sumário: Consumidor recebe a entrega do Vendedor
 
-Sumário: Consumidor recebe a entrega do Vendedor
+# Complexidade: Baixa
 
-Complexidade: Baixa
+# Pré-Condições: Efetuar pagamento 
 
-Pré-Condições: Efetuar pagamento 
+# Pós-Condições: O site confirma o produto para o consumidor 
 
-Pós-Condições: O site confirma o produto para o consumidor 
+# Ponto de inclusão: Nenhum
 
-Ponto de inclusão: Nenhum
-
-Ponto de extensão: Nenhum
+# Ponto de extensão: Nenhum
