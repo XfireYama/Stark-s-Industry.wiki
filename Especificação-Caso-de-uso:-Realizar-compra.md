@@ -19,16 +19,15 @@ Ponto de inclusão: Nenhum
 Ponto de extensão: Nenhum
 
 ### Fluxo Principal
-1. Consumidor efetua pedido
-2. Plataforma confirma pedido
-3. Vendedor verifica se há produto em estoque
-4. Consumidor realiza pagamento
-5. Plataforma recebe o pagamento
-6. Vendedor envia produto ao serviço de entrega
-7. Fim
-
-### Fluxo Alternativo
-1. Consumidor efetua pedido
-2. Plataforma confirma pedido
-3. Vendedor verifica que não há produto em estoque
-4. Fim
+1. Consumidor adiciona produto no carrinho 
+2. Consumidor fecha pedido no carrinho
+3. Plataforma exibe formulário de local de entrega (CEP, cidade, estado, logradouro)
+4. Consumidor preenche formulário e submete
+5. Plataforma exibe preço a pagar com taxa de entrega incluso
+6. Consumidor confirma
+7. Plataforma exibe formulário de forma de pagamento (método de pagamento, dados do método) e Termos de condição de uso da plataforma
+8. Consumidor preenche formulário de pagamento e submete, e aceita os termos
+9. Plataforma valida dados de pagamento
+10. Plataforma exibe mensagem de confirmação da compra 
+11. Plataforma envia recibo para o e-mail do Consumidor
+12. Fim
