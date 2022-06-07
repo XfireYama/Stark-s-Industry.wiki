@@ -18,4 +18,7 @@ Ponto de extensão: Nenhum
 
 ### Fluxo Pricipal
 
-1.
+| Ações dos Atores | Ações do Sistema |
+|------------------|------------------|
+
+
