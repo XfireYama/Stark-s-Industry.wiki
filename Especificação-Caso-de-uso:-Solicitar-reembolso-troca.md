@@ -12,15 +12,19 @@ Pós-condições: Disponibilidade do estoque para a troca, se não, realizar o r
 Ponto de inclusão: nenhum
 Ponto de extensão: nenhum
 
-## **** Fluxo Principal
+## Fluxo Principal
 
-1. Consumidor efetua o pedido
-2. Consumidor solicita o reembolso/troca
+1. Consumidor solicita o reembolso/troca
+2. Plataforma exibe o código de troca
 3. Vendedor verifica a disponibilidade da troca
-4. Efetua a troca do produto
-5. Fim
+4. Vendedor autoriza a troca.
+5. Consumidor leva o produto para o correio
+6. Vendedor recebe o produto
+7. Vendedor envia o produto desejado do cliente
+8. Consumidor recebe o produto.
+9. Fim
 
-## **** Fluxo Alternativo
+## Fluxo Alternativo
 
 1. Consumidor efetua o pedido.
 2. Consumidor solicita o reembolso
