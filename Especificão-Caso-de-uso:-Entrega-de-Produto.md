@@ -24,10 +24,11 @@ Ponto de extensão: Nenhum
 2. Vendedor confere o estoque
 3. Vendedor checa as informações de envio do consumidor
 4. Vendedor envia o produto pelo serviço de entrega
-5. Vendedor envia o código de rastreio para a plataforma
-6. Plataforma envia código de rastreio para o consumidor
-7. Consumidor recebe o produto do serviço de entrega
-8. Fim
+5. Serviço de entrega envia código de rastreio para o vendedor
+6. Vendedor envia o código de rastreio para a plataforma
+7. Plataforma envia código de rastreio para o consumidor
+8. Serviço de entrega entrega o produto para o consumidor
+9. Fim
 
 ### Fluxo Alternativo
 
@@ -36,3 +37,6 @@ Ponto de extensão: Nenhum
 3. Vendedor comunica a plataforma
 4. Plataforma cancela o pedido
 5. Plataforma estorna o valor do consumidor
+
+![Diagrama de Sequencia](https://user-images.githubusercontent.com/101070455/172481893-7bdcd6ea-78c2-4da6-af59-941969801868.jpg)
+
