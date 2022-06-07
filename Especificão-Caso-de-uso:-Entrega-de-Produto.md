@@ -1,4 +1,6 @@
-###  Atores: Vendedor, Plataforma, Consumidor
+#Casos de realização de compra
+
+Atores: Vendedor, Plataforma, Consumidor
 
 Nome: Entrega de Produto
 
@@ -13,3 +15,7 @@ Pós-Condições: O site confirma o produto para o consumidor
 Ponto de inclusão: Nenhum
 
 Ponto de extensão: Nenhum
+
+### Fluxo Pricipal
+
+1.
