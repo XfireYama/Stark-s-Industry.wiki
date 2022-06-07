@@ -1,4 +1,4 @@
-#Casos de realização de compra
+#Casos de Entrega de Produto
 
 Atores: Vendedor, Plataforma, Consumidor
 
@@ -18,7 +18,8 @@ Ponto de extensão: Nenhum
 
 ### Fluxo Pricipal
 
-| Ações dos Atores | Ações do Sistema |
-|------------------|------------------|
-
+| Ações do Ator | Ações do Sistema |
+|----------|---------|
+|1. Vendedor aguarda a entrega do produto | 2. Plataforma analisa o estoque do produto |
+|
 
