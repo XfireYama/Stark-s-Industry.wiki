@@ -4,12 +4,19 @@ Aluno: Diego Brian Park TIA 42030528
 
 
 Atores: Consumidor e Vendedor
+
 Nome: Solicitar reembolso/troca
+
 Sumário: PErmitir que o consumidor solicite o reembolso/troca da compra para o vendedor.
+
 Complexidade: baixa
+
 Pré-condições: Compra realizada do consumidor
+
 Pós-condições: Disponibilidade do estoque para a troca, se não, realizar o reembolso.
+
 Ponto de inclusão: nenhum
+
 Ponto de extensão: nenhum
 
 ## Fluxo Principal
