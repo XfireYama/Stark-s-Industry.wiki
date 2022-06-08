@@ -1,8 +1,6 @@
 Nome: Rafael Yasunori Ishibaru Yamashiro, TIA: 31918913
 
-* Atores:
-      Vendedor: Pessoa o qual vai decidir se vai promover o anúncio.
-      Plataforma: O site/plataforma de marketplace que oferece a oferta para promoção do anúncio.
+* Atores: Vendedor(Pessoa o qual vai decidir se vai promover o anúncio), Plataforma(O site/plataforma de marketplace que oferece a oferta para promoção do anúncio)
 * Complexidade: Baixa
 * Pré Condições: Vendedor cadastrado na plataforma. Ter anúncios criados.
 * Pós Condições: Confirmação do pagamento efetuado pelo vendedor para plataforma
