@@ -1,6 +1,6 @@
 Aluno: Felipe Jien Te Chuang
 
-# Casos de Entrega de Produto
+## Casos de Entrega de Produto
 
 Atores: Vendedor, Plataforma, Consumidor
 
@@ -18,7 +18,7 @@ Ponto de inclusão: Nenhum
 
 Ponto de extensão: Nenhum
 
-# Fluxo Pricipal
+## Fluxo Pricipal
 
 1. Vendedor recebe o pedido 
 2. Vendedor confere o estoque
@@ -30,7 +30,7 @@ Ponto de extensão: Nenhum
 8. Serviço de entrega entrega o produto para o consumidor
 9. Fim
 
-### Fluxo Alternativo
+## Fluxo Alternativo
 
 1. Vendedor recebe o pedido 
 2. Vendedor confere que não há estoque
