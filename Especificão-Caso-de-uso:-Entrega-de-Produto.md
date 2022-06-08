@@ -37,6 +37,3 @@ Ponto de extensão: Nenhum
 3. Vendedor comunica a plataforma
 4. Plataforma cancela o pedido
 5. Plataforma estorna o valor do consumidor
-
-![Diagrama de Sequencia](https://user-images.githubusercontent.com/101070455/172481893-7bdcd6ea-78c2-4da6-af59-941969801868.jpg)
-
