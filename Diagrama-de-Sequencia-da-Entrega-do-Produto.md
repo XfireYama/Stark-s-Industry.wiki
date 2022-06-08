@@ -1,6 +1,6 @@
 # Diagrama de Sequencia
 
-Aluno: Felipe Jien Te Chuang
+Aluno: Felipe Jien Te Chuang, TIA: 42008875
 
 ### Diagrama de Sequencia da Entrega do Produto
 
