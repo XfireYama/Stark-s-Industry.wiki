@@ -1,4 +1,4 @@
-#Diagrama de Sequencia
+# Diagrama de Sequencia
 
 Aluno: Felipe Jien Te Chuang
 
