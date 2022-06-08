@@ -2,6 +2,7 @@ Aluno: Ian Theodoro Campanhã - 42013178
 
 
 ### Casos de realização de compra
+
 Atores: Vendedor, Plataforma, Consumidor
 
 Nome: Realizar Compra
@@ -19,6 +20,7 @@ Ponto de inclusão: Nenhum
 Ponto de extensão: Nenhum
 
 ### Fluxo Principal
+
 1. Consumidor adiciona produto no carrinho 
 2. Consumidor fecha pedido no carrinho
 3. Plataforma exibe formulário de local de entrega (CEP, cidade, estado, logradouro)
