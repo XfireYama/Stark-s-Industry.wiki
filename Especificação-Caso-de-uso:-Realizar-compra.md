@@ -3,21 +3,14 @@ Aluno: Ian Theodoro Campanhã - 42013178
 
 ## Casos de realização de compra
 
-Atores: Vendedor, Plataforma, Consumidor
-
-Nome: Realizar Compra
-
-Sumário: Permitir que Consumidor realize uma compra na Plataforma
-
-Complexidade: Baixa
-
-Pré-Condições: Cadastro do Consumidor na Plataforma
-
-Pós-Condições: Informações sobre o pedido são enviadas por email ao Consumidor
-
-Ponto de inclusão: Nenhum
-
-Ponto de extensão: Nenhum
+* Atores: Vendedor, Plataforma, Consumidor
+* Nome: Realizar Compra
+* Sumário: Permitir que Consumidor realize uma compra na Plataforma
+* Complexidade: Baixa
+* Pré-Condições: Cadastro do Consumidor na Plataforma
+* Pós-Condições: Informações sobre o pedido são enviadas por email ao Consumidor
+* Ponto de inclusão: Nenhum
+* Ponto de extensão: Nenhum
 
 ## Fluxo Principal
 
