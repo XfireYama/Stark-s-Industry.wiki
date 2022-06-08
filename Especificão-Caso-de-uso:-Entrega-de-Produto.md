@@ -2,21 +2,14 @@ Aluno: Felipe Jien Te Chuang
 
 ## Casos de Entrega de Produto
 
-Atores: Vendedor, Plataforma, Consumidor
-
-Nome: Entrega de Produto
-
-Sumário: Consumidor recebe a entrega do Vendedor
-
-Complexidade: Baixa
-
-Pré-Condições: Efetuar pagamento 
-
-Pós-Condições: O site confirma o produto para o consumidor 
-
-Ponto de inclusão: Nenhum
-
-Ponto de extensão: Nenhum
+* Atores: Vendedor, Plataforma, Consumidor
+* Nome: Entrega de Produto
+* Sumário: Consumidor recebe a entrega do Vendedor
+* Complexidade: Baixa
+* Pré-Condições: Efetuar pagamento 
+* Pós-Condições: O site confirma o produto para o consumidor 
+* Ponto de inclusão: Nenhum
+* Ponto de extensão: Nenhum
 
 ## Fluxo Pricipal
 
