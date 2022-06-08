@@ -1,4 +1,6 @@
 ### Especificações de casos de uso: Criar Anuncio
+### Atores:
+Vendedor
 Fluxo Principal
 1. Vendedor envia informacoes do produto para aprovação
 2. Plataforma avalia solicitacao
