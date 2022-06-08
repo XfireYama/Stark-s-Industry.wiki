@@ -1,8 +1,8 @@
-Aluno: Felipe Jien Te Chuang
+Aluno: Felipe Jien Te Chuang, TIA: 42008875
 
-## Casos de Entrega de Produto
+## Casos de Envio do Produto
 
-* Atores: Vendedor, Plataforma, Consumidor
+* Atores: Vendedor, Sistema
 * Nome: Entrega de Produto
 * Sumário: Consumidor recebe a entrega do Vendedor
 * Complexidade: Baixa
@@ -11,22 +11,28 @@ Aluno: Felipe Jien Te Chuang
 * Ponto de inclusão: Nenhum
 * Ponto de extensão: Nenhum
 
-## Fluxo Pricipal
+## Fluxo Principal
+1. Vendedor recebe o pedido do sistema
+2. Sistema exibe dados para o vendedor
+3. Vendedor confirma que tem em estoque
+4. Sistema registra os produtos confirmados
+5. Vendedor confirma o envio do produto 
+6. Vendedor informa o código de rastreio
+7. Sistema registra o código de rastreio
+8. Sistema envia o código para o consumidor
 
-1. Vendedor recebe o pedido 
-2. Vendedor confere o estoque
-3. Vendedor checa as informações de envio do consumidor
-4. Vendedor envia o produto pelo serviço de entrega
-5. Serviço de entrega envia código de rastreio para o vendedor
-6. Vendedor envia o código de rastreio para a plataforma
-7. Plataforma envia código de rastreio para o consumidor
-8. Serviço de entrega entrega o produto para o consumidor
-9. Fim
+## Fluxo Alternativo de estoque total
+3. Vendedor confirma que não tem estoque total
+4. Vendedor registra no sistema
+5. Sistema notifica o consumidor
+6. Sistema estorna o valor total da compra
 
-## Fluxo Alternativo
+## Fluxo Alternativo de estoque parcial
+3. Vendedor confirma que não tem estoque parcial
+4. Vendedor registra no sistema
+5. Sistema notifica o consumidor
+6. Sistema estorna o valor dos produtos faltantes da compra
 
-1. Vendedor recebe o pedido 
-2. Vendedor confere que não há estoque
-3. Vendedor comunica a plataforma
-4. Plataforma cancela o pedido
-5. Plataforma estorna o valor do consumidor
+
+
+
