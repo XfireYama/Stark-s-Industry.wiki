@@ -1,6 +1,6 @@
 Aluno: Diego Brian Park TIA 42030528
 
-## **** Casos de solicitação do reembolso/troca
+## Casos de solicitação do reembolso/troca
 
 
 Atores: Consumidor e Vendedor
