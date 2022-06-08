@@ -1,7 +1,7 @@
 Aluno: Ian Theodoro Campanhã - 42013178
 
 
-### Casos de realização de compra
+## Casos de realização de compra
 
 Atores: Vendedor, Plataforma, Consumidor
 
@@ -19,7 +19,7 @@ Ponto de inclusão: Nenhum
 
 Ponto de extensão: Nenhum
 
-### Fluxo Principal
+## Fluxo Principal
 
 1. Consumidor adiciona produto no carrinho 
 2. Consumidor fecha pedido no carrinho
