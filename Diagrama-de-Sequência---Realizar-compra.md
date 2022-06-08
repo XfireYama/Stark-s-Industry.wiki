@@ -6,5 +6,5 @@ Neste diagrama estão envolvidos o Consumidor e a Plataforma. Para realizar a co
 
 
 
-![realizar compra](https://user-images.githubusercontent.com/61765665/172626158-3d75bfc0-4d64-4f82-b376-c7e0881f1864.PNG)
+![realizar compra pronto](https://user-images.githubusercontent.com/61765665/172628571-1a7990a3-55aa-4f8d-8e0c-cec010c527db.PNG)
  
