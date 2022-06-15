@@ -1,7 +1,7 @@
 ### Especificações de casos de uso: Gerenciar Anuncio
 * Atores: Vendedor e Plataforma
-* Nome: Criar anuncio
-* Sumario: Criação do anuncio do produto
+* Nome: Gerenciar anuncio
+* Sumario: Gerenciamento dos anuncios dos produtos
 * Complexidade: Baixa
 * Pré condição: vendedor ter cadastro na plataforma
 * Pós Condição: nenhum
