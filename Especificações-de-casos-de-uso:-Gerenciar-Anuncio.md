@@ -4,7 +4,7 @@
 * Sumario: Criação do anuncio do produto
 * Complexidade: Baixa
 * Pré condição: vendedor ter cadastro na plataforma
-* Pós Condição: ter o produto para a venda
+* Pós Condição: nenhum
 * ponto de inclusao: nenhum
 * ponto de exclusao: nenhum 
 ### Fluxo Principal
