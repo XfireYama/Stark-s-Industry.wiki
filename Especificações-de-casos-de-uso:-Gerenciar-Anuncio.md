@@ -1,4 +1,4 @@
-### Especificações de casos de uso: Criar Anuncio
+### Especificações de casos de uso: Gerenciar Anuncio
 * Atores: Vendedor e Plataforma
 * Nome: Criar anuncio
 * Sumario: Criação do anuncio do produto
