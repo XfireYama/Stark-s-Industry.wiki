@@ -1,6 +1,6 @@
 Aluno: Felipe Jien Te Chuang, TIA: 42008875
 
-## Casos de Envio do Produto
+## Casos de Entrega do Produto
 
 * Atores: Vendedor, Sistema
 * Nome: Entrega de Produto
